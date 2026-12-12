@@ -1,0 +1,4 @@
+Model,R2_Score,RMSE,MAE,CV_R2_Mean,CV_R2_Std
+Random Forest Regressor,0.9859,2.5576,0.8718,0.9834,0.0049
+XGBoost Regressor,0.9811,2.9592,0.9228,0.9808,0.0058
+Linear Regression,0.969,3.7946,1.6753,0.9706,0.0066

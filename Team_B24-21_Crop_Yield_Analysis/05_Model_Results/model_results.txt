@@ -1,0 +1,25 @@
+=== STATE-WISE AGRICULTURAL YIELD PREDICTION - MODEL RESULTS ===
+Training samples: 4332 | Test samples: 1084
+Target variable: Yield (Tonnes/Hectare)
+Leakage-free features used: 12 numerical + 4 categorical
+
+--- Evaluation Metrics Comparison ---
+                  Model  R2_Score   RMSE    MAE  CV_R2_Mean  CV_R2_Std
+Random Forest Regressor    0.9859 2.5576 0.8718      0.9834     0.0049
+      XGBoost Regressor    0.9811 2.9592 0.9228      0.9808     0.0058
+      Linear Regression    0.9690 3.7946 1.6753      0.9706     0.0066
+
+Best Performing Model: Random Forest Regressor (Test R2 = 0.9859, RMSE = 2.5576, MAE = 0.8718)
+
+--- Top 10 Feature Importances (Random Forest Regressor) ---
+                        Feature  Importance
+            cat__Crop_Sugarcane    0.868530
+cat__Crop_Category_Horticulture    0.085690
+     num__Pesticide_per_Hectare    0.005697
+           num__Annual_Rainfall    0.005098
+              cat__Crop_Coconut    0.004110
+         cat__Season_Whole Year    0.004101
+    num__Fertilizer_per_Hectare    0.003653
+           cat__State_Rajasthan    0.003587
+           num__Input_Intensity    0.003552
+              cat__State_Punjab    0.003137
